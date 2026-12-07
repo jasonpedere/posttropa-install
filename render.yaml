@@ -1,0 +1,21 @@
+# PostTropa for one merchant, on Render (Starter, about US$7 a month; the Free plan sleeps).
+# Runs the prebuilt image, so no source code is involved. Render asks for the four
+# Supabase values on the first deploy; the app sets up the database itself when it starts.
+services:
+  - type: web
+    name: posttropa
+    runtime: image
+    image:
+      url: ghcr.io/jasonpedere/posttropa:latest
+    plan: starter
+    region: singapore
+    healthCheckPath: /login
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: SUPABASE_SECRET_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
