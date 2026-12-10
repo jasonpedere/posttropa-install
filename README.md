@@ -48,3 +48,7 @@ Kapag may bagong bersyon: sa Render, buksan ang service at pindutin ang **Manual
 
 - **"The Supabase settings are missing"**: sa Render, buksan ang **Environment** at tingnan kung kumpleto ang apat na value.
 - **"The database isn't set up yet"**: kadalasan mali ang `DATABASE_URL`. Siguraduhing **Session pooler** ang kinopya mo at napalitan ang `[YOUR-PASSWORD]`. Pagkatapos ayusin, pindutin ang **Manual Deploy → Restart service**.
+
+## Mga lisensya
+
+Gumagamit ang Video Maker ng FFmpeg para gumawa ng mga reel. Libreng software ang FFmpeg sa ilalim ng GNU GPL. Nasa [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) ang buong detalye at kung saan makukuha ang source code nito.
